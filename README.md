@@ -1,5 +1,3 @@
-# Customer-Segmentation
-
 # 🧾 Customer Segmentation using K-Means Clustering
 
 # 1. Project Title & Overview
